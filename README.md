@@ -50,6 +50,3 @@ The interception filter allows you configure what domains you want to be interce
 Example of interception filters (Note that there is default filter to avoid scripts and images):
 ![interception-filters](https://raw.githubusercontent.com/Quitten/Autorize/refs/heads/master/interception-filters.png)
 
-
-# Authors
-- Barak Tawily, CTO @ [enso.security](https://enso.security/) by day, [Application Security Researcher](https://quitten.github.io/) by night, former Application Security Consultant @ [AppSec Labs](https://appsec-labs.com/)
